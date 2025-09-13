@@ -29,6 +29,8 @@ header .inner-logo img{
 header .listmenu{
     border-radius: 10px;
     padding: 5px 20px;
+    font-weight: 900;
+    font-size: larger;
 }
 header .listmenu li a{
     color: white;
